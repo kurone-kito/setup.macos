@@ -14,7 +14,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Run cspell
-        uses: streetsidesoftware/cspell-action@6775881c37fa4d293f36b318316d59d03c839b39 # v9.3.0
+        uses: streetsidesoftware/cspell-action@8b9cb07fd664a567beafb195df6be8dd0e0aa510 # v10.0.0
       - name: Run markdownlint
         uses: DavidAnson/markdownlint-cli2-action@3ce8f712b5d8f31acd8e201be6d97e3d2bb23eb7 # v25.1.0
     timeout-minutes: 15
